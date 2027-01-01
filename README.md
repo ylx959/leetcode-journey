@@ -29,8 +29,8 @@ These are the marks I use in my lists:
 
 | Mark | Meaning |
 | --- | --- |
-| `^` | Solved fairly smoothly |
-| `*` | Needed extra effort, so worth reviewing |
+| `^` | Passed when I practiced it again |
+| `*` | Did not pass when I practiced it again |
 | `!` | Hard for me, so review it again soon |
 | `★` | Importance or how often it comes up in interviews (more stars = more important) |
 | `(E)` / `(M)` / `(H)` | Easy / Medium / Hard |
@@ -41,7 +41,7 @@ These are the marks I use in my lists:
 
 1. **One problem a day, at minimum.** Showing up matters more than the count.
 2. **Learn the pattern, not just the answer.** Every problem should teach a reusable idea.
-3. **Review what was hard.** Problems marked `*` or `!` come back for a second pass.
+3. **Review what was hard.** Problems marked `*` or `!` come back for another round until they earn a `^`.
 4. **Write down the insight.** A short note (like "binary search template" or "watch the head node") saves hours later.
 
 ---
